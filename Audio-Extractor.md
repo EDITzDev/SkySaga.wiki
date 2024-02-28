@@ -13,7 +13,7 @@ The Audio Extractor tool helps **extract and name** the individual raw audio fil
 
 # Conversion Guide (Optional)
 1. Download the latest release of [vgmstream](https://github.com/vgmstream/vgmstream/releases).
-2. Run the following command `vgmstream-cli.exe file_name.wem -o file_name.wav` for each `.wem` file in the `.\Extracted\` folder.
+2. Run the following command `vgmstream-cli.exe file_name.wem -o file_name.wav` for each `.wem` file in the `Extracted` folder.
 > Note: If you're using Windows you can create a `.bat` file with the below and drag and drop the `Extracted` folder instead.
 > ```bash
 > for /r %1 %%i in (*.wem) do X:\vgmstream\vgmstream-cli.exe "%%i" -o "%%~dpni.wav"
