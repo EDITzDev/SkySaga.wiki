@@ -1,4 +1,3 @@
-# Patched Launch
 The Patched Launch tool is an executable and DLL which patches the SkySaga client.
 
 ![image](https://github.com/EDITzDev/SkySaga/assets/7481152/c81df681-5893-4900-8611-3748a9a7031f)
