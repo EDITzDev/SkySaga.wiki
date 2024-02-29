@@ -1,4 +1,3 @@
-# Audio Extractor
 The Audio Extractor tool helps **extract and name** the individual raw audio files for SkySaga.
 
 # Prerequisites
