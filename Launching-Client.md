@@ -1,4 +1,3 @@
-# Launching Client
 The client has a built in environment variable system, there are two ways the client processes the environment variables.
 
 ### Preferred Method
