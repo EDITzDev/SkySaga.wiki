@@ -43,7 +43,7 @@
 | dfthighestfreq | dfthighf | int | 1300 | |
 | disable_ambience | disamb | bool | | |
 | disable_music | dismusic | bool | | |
-| dispflags | df | int | | See [Client Display Flags](Client Display-Flags) |
+| dispflags | df | int | | See [Client Display Flags](Client-Display-Flags) |
 | dispscale | dps | string | 1.0f | Has to be between 0.1 and 10.0 |
 | dispx | dpx | int | | X Position of window on windowed mode |
 | dispy | dpy | int | | Y Position of window on windowed mode |
