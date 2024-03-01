@@ -82,7 +82,7 @@
 | homeworld | home | string | w_World |
 | initflags | if | int | | See [Client Init Flags](Client-Init-Flags)
 | interfacevariables | ivar | int | 32 |
-| language | lang | int | | See [Languages](Languages)
+| language | lang | int | | See [Client Languages](Client-Languages)
 | livelinkHttpOnly | lhttp | bool | |
 | livelinkPort | lPort | int | 80 |
 | loadfromdisk | disk | bool | | Sets [CLIENT_LOAD_TYPE_LOAD_FROM_DISK](Client-Load-Types) flag
